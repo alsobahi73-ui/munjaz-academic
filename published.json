@@ -55817,9 +55817,9 @@
     "type": "official",
     "id": "5ca5b8975e903eee0dd3e66aa53cffde88e9d98ccea71ae3fc70bf01c95aeb44",
     "website_published_at": "2026-11-29T19:28:09.612Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-11-29T19:28:09.761Z",
-    "telegram_next_attempt_at": "2026-11-29T19:58:09.761Z"
+    "telegram_published_at": "2026-11-30T01:12:46.278Z",
+    "telegram_message_id": 1763,
+    "published_at": "2026-11-30T01:12:46.278Z"
   },
   {
     "title": "وزير التعليم يعلن موافقة رئيس الوزراء على استمرار المتعاقدين في الدراسات العليا..",
@@ -55831,9 +55831,9 @@
     "type": "official",
     "id": "52693b435bec870944ecf07f07efa7c6304fb6c18e54ee8600662e4e5335dec6",
     "website_published_at": "2026-11-29T19:28:09.793Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-11-29T19:28:09.938Z",
-    "telegram_next_attempt_at": "2026-11-29T19:58:09.938Z"
+    "telegram_published_at": "2026-11-30T01:12:46.545Z",
+    "telegram_message_id": 1764,
+    "published_at": "2026-11-30T01:12:46.545Z"
   },
   {
     "title": "جامعة الفرات الأوسط التقنية تختتم نهائي خماسي الكرة في رحاب كلية البوليتكنك النجف..",
@@ -55845,9 +55845,9 @@
     "type": "official",
     "id": "69197b4d142b8710b56f431f8ae16cca19b23056395fd7cf39104369b2c1f14b",
     "website_published_at": "2026-11-29T19:28:09.965Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-11-29T19:28:10.115Z",
-    "telegram_next_attempt_at": "2026-11-29T19:58:10.115Z"
+    "telegram_published_at": "2026-11-30T01:12:46.814Z",
+    "telegram_message_id": 1765,
+    "published_at": "2026-11-30T01:12:46.814Z"
   },
   {
     "title": "#نحو_جامعة_منتجة_واستقلالية_أكاديميةمجلس إدارة الفرات الأوسط التقنية يرسم مساراً استراتيجياً لعام 2026 – 2027..",
@@ -55859,9 +55859,9 @@
     "type": "official",
     "id": "b7a4ede9865e33c20f8c461b321bc7308fa6cb8391f9d82361cdb4a07d0b91c8",
     "website_published_at": "2026-11-29T19:28:10.147Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-11-29T19:28:10.290Z",
-    "telegram_next_attempt_at": "2026-11-29T19:58:10.290Z"
+    "telegram_published_at": "2026-11-30T01:12:47.101Z",
+    "telegram_message_id": 1766,
+    "published_at": "2026-11-30T01:12:47.101Z"
   },
   {
     "title": "اختيارمقرر قسم طب الأسنان في كلية اليرموك الجامعة مقيّماً علمياً في مجلة الرافدين الطبية",
@@ -55873,9 +55873,9 @@
     "type": "official",
     "id": "95f56c9724e53c016c605224191fabe87c77eb32d4e5b77427433e2f65c5ec19",
     "website_published_at": "2026-11-29T19:28:10.322Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-11-29T19:28:10.471Z",
-    "telegram_next_attempt_at": "2026-11-29T19:58:10.471Z"
+    "telegram_published_at": "2026-11-30T01:12:47.399Z",
+    "telegram_message_id": 1767,
+    "published_at": "2026-11-30T01:12:47.399Z"
   },
   {
     "title": "قسم طب الأسنان في كلية اليرموك الجامعة يقيم ندوة علمية حول دور الفلورايد في الوقاية من تسوس الأسنان",
@@ -55887,9 +55887,9 @@
     "type": "official",
     "id": "af8f401a20be56743bb60f0cd993e0041283a4e7f8c523c557d354654a4d330e",
     "website_published_at": "2026-11-29T19:28:10.505Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-11-29T19:28:10.668Z",
-    "telegram_next_attempt_at": "2026-11-29T19:58:10.668Z"
+    "telegram_published_at": "2026-11-30T01:12:51.738Z",
+    "telegram_message_id": 1768,
+    "published_at": "2026-11-30T01:12:51.738Z"
   },
   {
     "title": "كلية التربية في جامعة الكوت تقيم دورة علمية حول آليات كتابة بحوث التخرج وأخلاقيات البحث العلمي.",
@@ -55901,8 +55901,8 @@
     "type": "official",
     "id": "511d22388f5ba1c1521d4fc1c050a2682bacb17a04bf23f28185c280c656a497",
     "website_published_at": "2026-11-29T19:28:10.703Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-11-29T19:28:10.850Z",
-    "telegram_next_attempt_at": "2026-11-29T19:58:10.850Z"
+    "telegram_published_at": "2026-11-30T01:12:52.013Z",
+    "telegram_message_id": 1769,
+    "published_at": "2026-11-30T01:12:52.013Z"
   }
 ]
