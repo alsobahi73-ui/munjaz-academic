@@ -56657,9 +56657,9 @@
     "type": "official",
     "id": "573193c10c7864f096f2a81c9289e8713cec3fbc284923f34c34b470b4c4f537",
     "website_published_at": "2026-12-01T02:25:49.219Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-01T02:25:49.380Z",
-    "telegram_next_attempt_at": "2026-12-01T02:55:49.380Z"
+    "telegram_failures": 2,
+    "telegram_last_error_at": "2026-12-01T11:58:00.359Z",
+    "telegram_next_attempt_at": "2026-12-01T12:58:00.359Z"
   },
   {
     "title": "كلية الصيدلة في جامعة الناجي تقيم ندوة علمية حول الصحة النفسية والمخاطر المجتمعية للظواهر السلبية التي تواجه الطالب الجامعي",
@@ -56671,8 +56671,8 @@
     "type": "official",
     "id": "efb11aec65e2fea735911a5c549a87333491c3718baa56a07bc00e53578f5a5e",
     "website_published_at": "2026-12-01T02:25:49.417Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-01T02:25:49.582Z",
-    "telegram_next_attempt_at": "2026-12-01T02:55:49.582Z"
+    "telegram_published_at": "2026-12-01T11:58:00.859Z",
+    "telegram_message_id": 1823,
+    "published_at": "2026-12-01T11:58:00.859Z"
   }
 ]
