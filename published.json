@@ -57385,8 +57385,8 @@
     "type": "official",
     "id": "8d3522fe363367a9994c7ef8767647f4b586c89b793fdaca3c11ae2521f240f7",
     "website_published_at": "2026-12-02T16:23:59.476Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-02T16:23:59.715Z",
-    "telegram_next_attempt_at": "2026-12-02T16:53:59.715Z"
+    "telegram_published_at": "2026-12-03T12:57:04.095Z",
+    "telegram_message_id": 1875,
+    "published_at": "2026-12-03T12:57:04.095Z"
   }
 ]
