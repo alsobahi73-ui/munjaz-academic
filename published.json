@@ -57679,9 +57679,9 @@
     "type": "official",
     "id": "3cee2df8077ffa00bf3242e498b14c5fa172f90014b01c601f593ed4ec783db8",
     "website_published_at": "2026-12-03T18:24:15.236Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-03T18:24:15.422Z",
-    "telegram_next_attempt_at": "2026-12-03T18:54:15.422Z"
+    "telegram_published_at": "2026-12-04T08:16:07.312Z",
+    "telegram_message_id": 1896,
+    "published_at": "2026-12-04T08:16:07.312Z"
   },
   {
     "title": "رئيس جامعة الفرات الأوسط التقنية يصادق على الترقيات العلمية لعدد من التدريسيين ويؤكد: الترقيات استحقاق علمي ودعم لمسيرة الجامعة…",
@@ -57693,8 +57693,8 @@
     "type": "official",
     "id": "83722d2a3cc19911d3d621f90427297891e2354902ddb910577554ac00ea574d",
     "website_published_at": "2026-12-03T18:24:15.459Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-03T18:24:15.646Z",
-    "telegram_next_attempt_at": "2026-12-03T18:54:15.646Z"
+    "telegram_published_at": "2026-12-04T08:16:07.542Z",
+    "telegram_message_id": 1897,
+    "published_at": "2026-12-04T08:16:07.542Z"
   }
 ]
