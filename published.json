@@ -58729,9 +58729,9 @@
     "type": "official",
     "id": "8ae00c3f4d5646b7da1f512f676374ce0d254a27036081a7c12ebd8a3de79cea",
     "website_published_at": "2026-12-06T10:37:20.993Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-06T10:37:21.134Z",
-    "telegram_next_attempt_at": "2026-12-06T11:07:21.134Z"
+    "telegram_published_at": "2026-12-06T12:39:10.030Z",
+    "telegram_message_id": 1971,
+    "published_at": "2026-12-06T12:39:10.030Z"
   },
   {
     "title": "جامعة تكنولوجيا المعلومات والاتصالات تختتم فعاليات مؤتمرها الدولي العاشر (NTICT’2026) بنسخته العاشرة",
@@ -58743,9 +58743,9 @@
     "type": "official",
     "id": "c2cdd9120f7cb70b31bde0394e0f3db70c3edba41f3f6d24cd1d87cec8992599",
     "website_published_at": "2026-12-06T10:37:21.168Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-06T10:37:21.359Z",
-    "telegram_next_attempt_at": "2026-12-06T11:07:21.359Z"
+    "telegram_published_at": "2026-12-06T12:39:10.298Z",
+    "telegram_message_id": 1972,
+    "published_at": "2026-12-06T12:39:10.298Z"
   },
   {
     "title": "D!c^UC*x73AuBEgd*t^qiV0X  مركز الحاسبة الإلكترونية يواصل العمل على استكمال منصة براءات الاختراع في الجامعة التقنية الجنوبية استعداداً لإطلاقها رسمياً",
@@ -58757,8 +58757,8 @@
     "type": "official",
     "id": "27239fd47e5815c98bafe9f54ebf3866348f6b3b94858a7c682ac03fa57a5eb8",
     "website_published_at": "2026-12-06T10:37:21.394Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-06T10:37:21.622Z",
-    "telegram_next_attempt_at": "2026-12-06T11:07:21.623Z"
+    "telegram_published_at": "2026-12-06T12:39:10.557Z",
+    "telegram_message_id": 1973,
+    "published_at": "2026-12-06T12:39:10.557Z"
   }
 ]
