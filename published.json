@@ -59457,9 +59457,9 @@
     "type": "official",
     "id": "ced8803eda2de098a42b4768324e3ecaa6356732f02f24cad49d825306f2732e",
     "website_published_at": "2026-12-07T11:48:20.482Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-07T11:48:20.604Z",
-    "telegram_next_attempt_at": "2026-12-07T12:18:20.604Z"
+    "telegram_published_at": "2026-12-08T01:50:10.136Z",
+    "telegram_message_id": 2023,
+    "published_at": "2026-12-08T01:50:10.136Z"
   },
   {
     "title": "جامعة تكنولوجيا المعلومات والاتصالات تنظم ندوة توعوية عن مخاطر المخدرات ضمن الأسبوع العراقي لمكافحتها",
@@ -59471,9 +59471,9 @@
     "type": "official",
     "id": "285ec1bb2d4e034d1623b00bcde08dd4dcca43b82709797d2b890d8d9f152e71",
     "website_published_at": "2026-12-07T11:48:20.649Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-07T11:48:20.771Z",
-    "telegram_next_attempt_at": "2026-12-07T12:18:20.771Z"
+    "telegram_published_at": "2026-12-08T01:50:10.454Z",
+    "telegram_message_id": 2024,
+    "published_at": "2026-12-08T01:50:10.454Z"
   },
   {
     "title": "التعليم تعلن نتائج نقل أبناء أعضاء الهيئة التدريسية…",
@@ -59485,9 +59485,9 @@
     "type": "official",
     "id": "b317998d0ac14d49a9a5e209c5b2522513b7184d968422ee8b147489c87c1e48",
     "website_published_at": "2026-12-07T11:48:20.823Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-07T11:48:20.968Z",
-    "telegram_next_attempt_at": "2026-12-07T12:18:20.968Z"
+    "telegram_published_at": "2026-12-08T01:50:10.694Z",
+    "telegram_message_id": 2025,
+    "published_at": "2026-12-08T01:50:10.694Z"
   },
   {
     "title": "مجلس جامعة الكفيل يناقش الاستعدادات النهائية للمؤتمر العلمي الدولي السابع ISCKU 2026",
@@ -59499,9 +59499,9 @@
     "type": "official",
     "id": "d13a327544beacf51da00338be4d23e3c4f273dc9f046d595bc72c32225f84f4",
     "website_published_at": "2026-12-07T11:48:21.020Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-07T11:48:21.151Z",
-    "telegram_next_attempt_at": "2026-12-07T12:18:21.151Z"
+    "telegram_published_at": "2026-12-08T01:50:10.928Z",
+    "telegram_message_id": 2026,
+    "published_at": "2026-12-08T01:50:10.928Z"
   },
   {
     "title": "من حصاد المعرفة إلى ميادين الإبداع كلية التمريض تفتح أبواب التميّز البحثي أمام طلبتها",
@@ -59513,9 +59513,9 @@
     "type": "official",
     "id": "69837dcb5001e983608d7b6ed4eccc7c9f691b6d2c69e6e3e51ca12ccae2e133",
     "website_published_at": "2026-12-07T11:48:21.201Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-07T11:48:21.349Z",
-    "telegram_next_attempt_at": "2026-12-07T12:18:21.349Z"
+    "telegram_published_at": "2026-12-08T01:50:11.174Z",
+    "telegram_message_id": 2027,
+    "published_at": "2026-12-08T01:50:11.174Z"
   },
   {
     "title": "جامعة العمارة الأهلية تقيم ورشة متخصصة عن السلامة والصحة المهنية وسلامة العمليات في قطاع النفط والغاز",
@@ -59527,8 +59527,8 @@
     "type": "official",
     "id": "400a958e693f7187dc7d2470ffa986903f6cc04947d7f63864ad6e53d48d10b1",
     "website_published_at": "2026-12-07T11:48:21.400Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-07T11:48:21.524Z",
-    "telegram_next_attempt_at": "2026-12-07T12:18:21.524Z"
+    "telegram_published_at": "2026-12-08T01:50:17.458Z",
+    "telegram_message_id": 2028,
+    "published_at": "2026-12-08T01:50:17.458Z"
   }
 ]
