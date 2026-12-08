@@ -59821,9 +59821,9 @@
     "type": "official",
     "id": "a4243292e9e7f0a75a2d2947c9325ac6d1ca3d0f751111f3607359a4eb3e759f",
     "website_published_at": "2026-12-08T02:15:10.667Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T02:15:10.793Z",
-    "telegram_next_attempt_at": "2026-12-08T02:45:10.793Z"
+    "telegram_published_at": "2026-12-08T13:00:06.394Z",
+    "telegram_message_id": 2049,
+    "published_at": "2026-12-08T13:00:06.394Z"
   },
   {
     "title": "جامعة نينوى تستضيف تصفيات بطولة الجامعات العراقية بالكرة الطائرة للمنطقة الشمالية",
@@ -59835,9 +59835,9 @@
     "type": "official",
     "id": "3d41a3d095ea4da63d1bfc2e8e305d87bf2eab7c070c468e0481861d225f939d",
     "website_published_at": "2026-12-08T02:15:10.821Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T02:15:10.962Z",
-    "telegram_next_attempt_at": "2026-12-08T02:45:10.962Z"
+    "telegram_published_at": "2026-12-08T13:00:06.687Z",
+    "telegram_message_id": 2050,
+    "published_at": "2026-12-08T13:00:06.687Z"
   },
   {
     "title": "جامعة جابر بن حيان تشارك في مهرجان «عباءتي» الجامعي بمشاركة نحو خمسة آلاف طالبة من مختلف الجامعات العراقية",
@@ -59849,9 +59849,9 @@
     "type": "official",
     "id": "44fc86c06e0d9482f2feddf6b45e000b5e217184fc758df8acd7f13ec38004c3",
     "website_published_at": "2026-12-08T02:15:10.996Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T02:15:11.123Z",
-    "telegram_next_attempt_at": "2026-12-08T02:45:11.123Z"
+    "telegram_published_at": "2026-12-08T13:00:06.995Z",
+    "telegram_message_id": 2051,
+    "published_at": "2026-12-08T13:00:06.995Z"
   },
   {
     "title": "رئيس جامعة جابر بن حيان يتابع ميدانياً البيئة التعليمية في القاعات والمختبرات الدراسية",
@@ -59863,9 +59863,9 @@
     "type": "official",
     "id": "de0956fbf2aba9bf228ee92a8c27e5e00b946d0bddc41853f040053c27ec05be",
     "website_published_at": "2026-12-08T02:15:11.159Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T02:15:11.289Z",
-    "telegram_next_attempt_at": "2026-12-08T02:45:11.289Z"
+    "telegram_published_at": "2026-12-08T13:00:07.285Z",
+    "telegram_message_id": 2052,
+    "published_at": "2026-12-08T13:00:07.285Z"
   },
   {
     "title": "ندوة علمية",
@@ -59877,9 +59877,9 @@
     "type": "official",
     "id": "26b912ede2745d35b90a908c10e94e5b6cf47733cfbbbee03b46125fcae00ba8",
     "website_published_at": "2026-12-08T02:15:11.323Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T02:15:11.450Z",
-    "telegram_next_attempt_at": "2026-12-08T02:45:11.450Z"
+    "telegram_published_at": "2026-12-08T13:00:07.580Z",
+    "telegram_message_id": 2053,
+    "published_at": "2026-12-08T13:00:07.580Z"
   },
   {
     "title": "ندوة علمية",
@@ -59891,8 +59891,8 @@
     "type": "official",
     "id": "18d82bb82c3a78eeaac6d68c93d6f664fedf98144177c6fad76af84220415bba",
     "website_published_at": "2026-12-08T02:15:11.492Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T02:15:11.637Z",
-    "telegram_next_attempt_at": "2026-12-08T02:45:11.637Z"
+    "telegram_published_at": "2026-12-08T13:00:11.987Z",
+    "telegram_message_id": 2054,
+    "published_at": "2026-12-08T13:00:11.987Z"
   }
 ]
