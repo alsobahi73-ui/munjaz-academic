@@ -59905,9 +59905,9 @@
     "type": "official",
     "id": "a450f6309814c960480add4d5c88b084d49b94b26122cb092eb3758d2a2f7f73",
     "website_published_at": "2026-12-08T13:27:40.859Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T13:27:41.168Z",
-    "telegram_next_attempt_at": "2026-12-08T13:57:41.168Z"
+    "telegram_published_at": "2026-12-09T00:01:25.136Z",
+    "telegram_message_id": 2075,
+    "published_at": "2026-12-09T00:01:25.136Z"
   },
   {
     "title": "وزير التعليم يوجه بتشكيل لجنة وزارية لتفقد كلية الطب بجامعة ديالى",
@@ -60199,9 +60199,9 @@
     "type": "official",
     "id": "4ba9edde5600fca273cd8fcb427804a1052e6079eb65572e01597e2c02136f4b",
     "website_published_at": "2026-12-08T13:27:58.853Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T13:27:59.003Z",
-    "telegram_next_attempt_at": "2026-12-08T13:57:59.003Z"
+    "telegram_published_at": "2026-12-09T00:01:25.397Z",
+    "telegram_message_id": 2076,
+    "published_at": "2026-12-09T00:01:25.397Z"
   },
   {
     "title": "كلية الهندسة تعزز الوعي بمخاطر المخدرات وسبل مكافحتها",
@@ -60213,9 +60213,9 @@
     "type": "official",
     "id": "18df8fec9612709ee145baa1d582b7dea55ccc302ccf7a070a615bc540b3ef95",
     "website_published_at": "2026-12-08T13:27:59.038Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T13:27:59.222Z",
-    "telegram_next_attempt_at": "2026-12-08T13:57:59.222Z"
+    "telegram_published_at": "2026-12-09T00:01:25.663Z",
+    "telegram_message_id": 2077,
+    "published_at": "2026-12-09T00:01:25.663Z"
   },
   {
     "title": "جامعة الفرات الأوسط التقنية تشارك في مهرجان “عباءتي” في العتبة العلوية المقدسة…",
@@ -60227,9 +60227,9 @@
     "type": "official",
     "id": "f10d47e6e47a8a8ad07dcc9db0d8261f021775ea9fc71eba9c9d3cafbaffaf5a",
     "website_published_at": "2026-12-08T13:27:59.256Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T13:27:59.399Z",
-    "telegram_next_attempt_at": "2026-12-08T13:57:59.399Z"
+    "telegram_published_at": "2026-12-09T00:01:25.937Z",
+    "telegram_message_id": 2078,
+    "published_at": "2026-12-09T00:01:25.937Z"
   },
   {
     "title": "التعليم تعلن توفر منح دراسية يابانية لغير الموظفين..",
@@ -60241,9 +60241,9 @@
     "type": "official",
     "id": "76cd5c5a29943350ee77602f30c9073dd8fe1deb99dcddaaabf3aa8b1d0d2070",
     "website_published_at": "2026-12-08T13:27:59.436Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T13:27:59.591Z",
-    "telegram_next_attempt_at": "2026-12-08T13:57:59.591Z"
+    "telegram_published_at": "2026-12-09T00:01:26.201Z",
+    "telegram_message_id": 2079,
+    "published_at": "2026-12-09T00:01:26.201Z"
   },
   {
     "title": "بحث علمي جديد للدكتور عقيل إسماعيل غني",
@@ -60255,8 +60255,8 @@
     "type": "official",
     "id": "6d709cc6d6c0148d866f9fd744a6a9bcccaf585769f66b6ea2a8bf8d68ab4543",
     "website_published_at": "2026-12-08T13:27:59.626Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-08T13:27:59.771Z",
-    "telegram_next_attempt_at": "2026-12-08T13:57:59.771Z"
+    "telegram_published_at": "2026-12-09T00:01:32.486Z",
+    "telegram_message_id": 2080,
+    "published_at": "2026-12-09T00:01:32.486Z"
   }
 ]
