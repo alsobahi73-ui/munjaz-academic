@@ -61389,9 +61389,9 @@
     "type": "official",
     "id": "0e86e32fc4ac95399f438a04868a10d5ef3f975f5a37c17ab593d19207fb7243",
     "website_published_at": "2026-12-13T08:47:43.390Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-13T08:47:43.536Z",
-    "telegram_next_attempt_at": "2026-12-13T09:17:43.536Z"
+    "telegram_published_at": "2026-12-13T22:07:11.894Z",
+    "telegram_message_id": 2161,
+    "published_at": "2026-12-13T22:07:11.894Z"
   },
   {
     "title": "جامعة الفرات الأوسط التقنية تبحث مع شركة “العملاق الأحمر – تويوتا” آليات تدريب الطلبة وتشغيل الخريجين……",
@@ -61403,9 +61403,9 @@
     "type": "official",
     "id": "409141128c66aceea3ee3321e65565673b7a5b67cbfd4c540215a9fc2c2555fc",
     "website_published_at": "2026-12-13T08:47:43.588Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-13T08:47:43.735Z",
-    "telegram_next_attempt_at": "2026-12-13T09:17:43.735Z"
+    "telegram_published_at": "2026-12-13T22:07:12.140Z",
+    "telegram_message_id": 2162,
+    "published_at": "2026-12-13T22:07:12.140Z"
   },
   {
     "title": "جامعة النور تحتضن أعمال المؤتمر العلمي الدولي الرابع للعلوم الطبية والصيدلانية بمشاركة أكاديمية رفيعة",
@@ -61417,8 +61417,8 @@
     "type": "official",
     "id": "0a382e1d7073471ae18cc159b5cb4461c566f5faafcd8a7c8372894c9fa4afca",
     "website_published_at": "2026-12-13T08:47:43.787Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-13T08:47:44.074Z",
-    "telegram_next_attempt_at": "2026-12-13T09:17:44.074Z"
+    "telegram_published_at": "2026-12-13T22:07:12.385Z",
+    "telegram_message_id": 2163,
+    "published_at": "2026-12-13T22:07:12.385Z"
   }
 ]
