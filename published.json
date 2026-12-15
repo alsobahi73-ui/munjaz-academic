@@ -62131,9 +62131,9 @@
     "type": "official",
     "id": "5c646f61a99c762e7cd3efd09788618ca530a048cb1ca5bec29a14d621b5b663",
     "website_published_at": "2026-12-14T15:52:51.962Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-14T15:52:52.129Z",
-    "telegram_next_attempt_at": "2026-12-14T16:22:52.129Z"
+    "telegram_published_at": "2026-12-15T07:32:49.404Z",
+    "telegram_message_id": 2214,
+    "published_at": "2026-12-15T07:32:49.404Z"
   },
   {
     "title": "إعلان",
@@ -62145,9 +62145,9 @@
     "type": "official",
     "id": "da08ca5ac7a90db8851e519adba300115e8c7c564116ce4fceaacf2d08a79dad",
     "website_published_at": "2026-12-14T15:52:52.161Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-14T15:52:52.355Z",
-    "telegram_next_attempt_at": "2026-12-14T16:22:52.355Z"
+    "telegram_published_at": "2026-12-15T07:32:49.695Z",
+    "telegram_message_id": 2215,
+    "published_at": "2026-12-15T07:32:49.695Z"
   },
   {
     "title": "كلية الطب تقيم دورة تدريبية حول آليات تقييم رصانة المجلات العلمية وإجراءات اعتمادها  ‏",
@@ -62159,9 +62159,9 @@
     "type": "official",
     "id": "4992167cdc2d4cbc25a1a2cbe09db82b478d3da4bd4422e75ad88e6e5d83311c",
     "website_published_at": "2026-12-14T15:52:52.387Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-14T15:52:52.555Z",
-    "telegram_next_attempt_at": "2026-12-14T16:22:52.555Z"
+    "telegram_published_at": "2026-12-15T07:32:49.945Z",
+    "telegram_message_id": 2216,
+    "published_at": "2026-12-15T07:32:49.945Z"
   },
   {
     "title": "جامعة الفرات الأوسط التقنية تنظّم ندوة تعريفية حول قانون حظر الأنشطة العنصرية رقم (32) لسنة 2016..",
@@ -62173,9 +62173,9 @@
     "type": "official",
     "id": "c7d1bef517d6d494c40589a9843702f1d7621f6cb640504858a0dc89d0b5b456",
     "website_published_at": "2026-12-14T15:52:52.594Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-14T15:52:52.743Z",
-    "telegram_next_attempt_at": "2026-12-14T16:22:52.743Z"
+    "telegram_published_at": "2026-12-15T07:32:50.210Z",
+    "telegram_message_id": 2217,
+    "published_at": "2026-12-15T07:32:50.210Z"
   },
   {
     "title": "مجلس جامعة الكفيل يعقد جلسته النهائية.. استكمال الاستعدادات للمؤتمر العلمي الدولي السابع",
@@ -62187,9 +62187,9 @@
     "type": "official",
     "id": "9f26e93a49dd4b96afe2a85ca9a7aac0016e3eeb8893dcf0c6a9c9206be87b7c",
     "website_published_at": "2026-12-14T15:52:52.782Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-14T15:52:52.933Z",
-    "telegram_next_attempt_at": "2026-12-14T16:22:52.933Z"
+    "telegram_published_at": "2026-12-15T07:32:50.453Z",
+    "telegram_message_id": 2218,
+    "published_at": "2026-12-15T07:32:50.453Z"
   },
   {
     "title": "جامعة الزهراء تستعد لاحتضان المؤتمر العلمي الدولي الخامس WANA",
@@ -62201,8 +62201,8 @@
     "type": "official",
     "id": "328f664f0d6d170046b89d92a334ee080a463175dd323c4109bf4e5f41dd55ba",
     "website_published_at": "2026-12-14T15:52:52.967Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-14T15:52:53.113Z",
-    "telegram_next_attempt_at": "2026-12-14T16:22:53.113Z"
+    "telegram_published_at": "2026-12-15T07:32:54.746Z",
+    "telegram_message_id": 2219,
+    "published_at": "2026-12-15T07:32:54.746Z"
   }
 ]
