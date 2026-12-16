@@ -62495,8 +62495,8 @@
     "type": "official",
     "id": "299b8054c92ad9eb8911e38dc39bb8fdaea6604fd8b177426a7c606129e4fedd",
     "website_published_at": "2026-12-15T12:52:16.838Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-15T12:52:16.996Z",
-    "telegram_next_attempt_at": "2026-12-15T13:22:16.996Z"
+    "telegram_published_at": "2026-12-16T03:11:40.353Z",
+    "telegram_message_id": 2240,
+    "published_at": "2026-12-16T03:11:40.353Z"
   }
 ]
