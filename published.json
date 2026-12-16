@@ -62999,9 +62999,9 @@
     "type": "official",
     "id": "c242b4584d359f71bd3b48614641303e948a1f2c7b7ef7ed8deaae6cf52c3187",
     "website_published_at": "2026-12-16T18:09:12.517Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-16T18:09:12.688Z",
-    "telegram_next_attempt_at": "2026-12-16T18:39:12.688Z"
+    "telegram_published_at": "2026-12-16T22:21:46.701Z",
+    "telegram_message_id": 2276,
+    "published_at": "2026-12-16T22:21:46.701Z"
   },
   {
     "title": "كلية التربية في جامعة الكوت تقيم ندوة علمية حول حماية الطفل وحقوقه في الإسلام",
@@ -63013,8 +63013,8 @@
     "type": "official",
     "id": "8a678dc42d3cef653ef852fad8f319fc69e6bc61c0d83960ba0dfecd3cbf661d",
     "website_published_at": "2026-12-16T18:09:12.741Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-16T18:09:12.910Z",
-    "telegram_next_attempt_at": "2026-12-16T18:39:12.910Z"
+    "telegram_published_at": "2026-12-16T22:21:46.967Z",
+    "telegram_message_id": 2277,
+    "published_at": "2026-12-16T22:21:46.967Z"
   }
 ]
