@@ -65575,9 +65575,9 @@
     "type": "official",
     "id": "48c58033eb69f88f310a5c78472648c0f900031bf207b60fdad90b73921168dd",
     "website_published_at": "2026-12-23T10:21:04.779Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-23T10:21:05.161Z",
-    "telegram_next_attempt_at": "2026-12-23T10:51:05.161Z"
+    "telegram_published_at": "2026-12-23T15:40:38.695Z",
+    "telegram_message_id": 2476,
+    "published_at": "2026-12-23T15:40:38.695Z"
   },
   {
     "title": "مركز الحاسبة الإلكترونية يقيم دورة تدريبية بعنوان (تنصيب نظام تشغيل Windows 10)",
