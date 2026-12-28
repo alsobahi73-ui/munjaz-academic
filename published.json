@@ -67787,9 +67787,9 @@
     "type": "official",
     "id": "db69a93001400b3ec6b3a99c5c3f33c05756509319d2ba6e98888cacf22700c7",
     "website_published_at": "2026-12-28T19:20:51.228Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-28T19:20:51.439Z",
-    "telegram_next_attempt_at": "2026-12-28T19:50:51.439Z"
+    "telegram_published_at": "2026-12-28T22:44:02.318Z",
+    "telegram_message_id": 2618,
+    "published_at": "2026-12-28T22:44:02.318Z"
   },
   {
     "title": "التعليم تعلن دليل الجامعات الأجنبية الرصينة المعتمدة للعام الدراسي 2027/2026..",
@@ -67801,9 +67801,9 @@
     "type": "official",
     "id": "732a9d107249ecb42aefefcca0e2f32e0e926bbb9bb5f917b75ac6ca5fb66a87",
     "website_published_at": "2026-12-28T19:20:51.480Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-28T19:20:51.669Z",
-    "telegram_next_attempt_at": "2026-12-28T19:50:51.669Z"
+    "telegram_published_at": "2026-12-28T22:44:02.533Z",
+    "telegram_message_id": 2619,
+    "published_at": "2026-12-28T22:44:02.533Z"
   },
   {
     "title": "دائرة مساعد رئيس الجامعة للشؤون الإدارية تنجز 151 معاملة لاحتساب الشهادات وتسريع وتغيير العناوين الوظيفية…",
@@ -67815,9 +67815,9 @@
     "type": "official",
     "id": "c5be80d759429c1dad5251f30f505ea74080872ad3a28c5d8c2fadb8bd10f2a4",
     "website_published_at": "2026-12-28T19:20:51.714Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-28T19:20:51.936Z",
-    "telegram_next_attempt_at": "2026-12-28T19:50:51.936Z"
+    "telegram_published_at": "2026-12-28T22:44:02.735Z",
+    "telegram_message_id": 2620,
+    "published_at": "2026-12-28T22:44:02.735Z"
   },
   {
     "title": "باحثة في مركز الزراعة الذكية بجامعة النور تنشر بحثاً علمياً ضمن منشورات IEEE",
@@ -67829,8 +67829,8 @@
     "type": "official",
     "id": "9b6657cebbd6318d9f6a83b8ddcc42408058d9a7a1fd409bd31ef0aaa5e27eb4",
     "website_published_at": "2026-12-28T19:20:51.977Z",
-    "telegram_failures": 1,
-    "telegram_last_error_at": "2026-12-28T19:20:52.169Z",
-    "telegram_next_attempt_at": "2026-12-28T19:50:52.169Z"
+    "telegram_published_at": "2026-12-28T22:44:02.974Z",
+    "telegram_message_id": 2621,
+    "published_at": "2026-12-28T22:44:02.974Z"
   }
 ]
