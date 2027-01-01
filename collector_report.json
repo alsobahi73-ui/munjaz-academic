@@ -1,6 +1,6 @@
 {
-  "time": "2027-01-01T08:26:58.852483+00:00",
-  "new_items": 20,
+  "time": "2027-01-01T17:29:03.357350+00:00",
+  "new_items": 0,
   "sources": [
     {
       "id": "mohesr-ministry-news",
@@ -29,7 +29,7 @@
       "status": "failed",
       "error": "ValueError: HTML article missing title/link",
       "needs_attention": true,
-      "consecutive_failures": 45
+      "consecutive_failures": 46
     },
     {
       "id": "univ-basra-news",
@@ -66,10 +66,9 @@
     {
       "id": "univ-iraqi-news",
       "new_items": 0,
-      "status": "failed",
-      "error": "ValueError: Discovered feeds failed: ValueError",
+      "status": "ok",
       "needs_attention": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     {
       "id": "univ-diyala-news",
@@ -88,7 +87,7 @@
     },
     {
       "id": "univ-wasit-news",
-      "new_items": 20,
+      "new_items": 0,
       "status": "ok",
       "needs_attention": false,
       "consecutive_failures": 0
@@ -106,7 +105,7 @@
       "status": "failed",
       "error": "ValueError: robots.txt unavailable; refusing to crawl",
       "needs_attention": true,
-      "consecutive_failures": 124
+      "consecutive_failures": 125
     },
     {
       "id": "univ-muthanna-news",
@@ -121,7 +120,7 @@
       "status": "failed",
       "error": "TimeoutError: The read operation timed out",
       "needs_attention": true,
-      "consecutive_failures": 81
+      "consecutive_failures": 82
     },
     {
       "id": "univ-alqasm-alkhdraa-news",
@@ -129,7 +128,7 @@
       "status": "failed",
       "error": "ValueError: HTML article missing title/link",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "univ-swmr-news",
@@ -155,7 +154,7 @@
       "status": "failed",
       "error": "ValueError: HTML article missing publication date",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "univ-ibn-sina-med-pharm-news",
@@ -174,10 +173,9 @@
     {
       "id": "jabr-bn-hayyan-medical-news",
       "new_items": 0,
-      "status": "failed",
-      "error": "ValueError: Discovered feeds failed: ValueError",
+      "status": "ok",
       "needs_attention": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     {
       "id": "univ-hamdaniya-news",
@@ -204,10 +202,9 @@
     {
       "id": "univ-tech-aljnwbya-news",
       "new_items": 0,
-      "status": "failed",
-      "error": "ValueError: News selector matched no articles",
+      "status": "ok",
       "needs_attention": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     {
       "id": "univ-tech-alwsta-news",
@@ -216,10 +213,9 @@
     {
       "id": "univ-furat-alawst-tech-news",
       "new_items": 0,
-      "status": "failed",
-      "error": "ValueError: News selector matched no articles",
+      "status": "ok",
       "needs_attention": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     {
       "id": "college-mansour-univ-news",
@@ -241,7 +237,7 @@
       "status": "failed",
       "error": "ValueError: HTML article missing publication date",
       "needs_attention": true,
-      "consecutive_failures": 146
+      "consecutive_failures": 147
     },
     {
       "id": "college-sht-alarb-univ-news",
@@ -253,10 +249,9 @@
     {
       "id": "college-hadba-univ-news",
       "new_items": 0,
-      "status": "failed",
-      "error": "ValueError: News selector matched no articles",
+      "status": "ok",
       "needs_attention": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     {
       "id": "college-alyrmwk-univ-news",
@@ -283,9 +278,9 @@
       "id": "univ-ahl-bait-news",
       "new_items": 0,
       "status": "failed",
-      "error": "ValueError: News selector matched no articles",
+      "error": "ValueError: HTML article missing title/link",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "univ-alaslamya-news",
@@ -293,7 +288,7 @@
       "status": "failed",
       "error": "ValueError: Redirect requires verified canonical URL",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "univ-kafeel-news",
@@ -301,7 +296,7 @@
       "status": "failed",
       "error": "ValueError: Redirect requires verified canonical URL",
       "needs_attention": true,
-      "consecutive_failures": 30
+      "consecutive_failures": 31
     },
     {
       "id": "college-alshykh-altwsy-univ-news",
@@ -309,7 +304,7 @@
       "status": "failed",
       "error": "ValueError: Discovered feeds failed: ValueError",
       "needs_attention": true,
-      "consecutive_failures": 114
+      "consecutive_failures": 115
     },
     {
       "id": "college-rasheed-univ-news",
@@ -317,7 +312,7 @@
       "status": "failed",
       "error": "HTTPError: HTTP Error 404: Not Found",
       "needs_attention": true,
-      "consecutive_failures": 155
+      "consecutive_failures": 156
     },
     {
       "id": "college-iraq-univ-news",
@@ -329,10 +324,9 @@
     {
       "id": "college-alhsyn-a-univ-news",
       "new_items": 0,
-      "status": "failed",
-      "error": "ValueError: News selector matched no articles",
+      "status": "ok",
       "needs_attention": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     {
       "id": "college-turath-univ-news",
@@ -388,7 +382,7 @@
       "status": "failed",
       "error": "HTTPError: HTTP Error 404: Not Found",
       "needs_attention": true,
-      "consecutive_failures": 70
+      "consecutive_failures": 71
     },
     {
       "id": "college-almzaya-univ-news",
@@ -396,7 +390,7 @@
       "status": "failed",
       "error": "ValueError: HTML article missing publication date",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "college-altf-univ-news",
@@ -408,10 +402,9 @@
     {
       "id": "college-aswl-aldin-univ-news",
       "new_items": 0,
-      "status": "failed",
-      "error": "ValueError: Discovered feeds failed: ValueError",
+      "status": "ok",
       "needs_attention": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     {
       "id": "college-farabi-univ-news",
@@ -426,7 +419,7 @@
       "status": "failed",
       "error": "ValueError: HTML article missing title/link",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "college-nukhba-univ-news",
@@ -434,15 +427,14 @@
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "college-safwa-univ-news",
       "new_items": 0,
-      "status": "failed",
-      "error": "ValueError: Discovered feeds failed: ValueError",
+      "status": "ok",
       "needs_attention": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     {
       "id": "univ-alamyd-news",
@@ -457,7 +449,7 @@
       "status": "failed",
       "error": "ValueError: robots.txt unavailable; refusing to crawl",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "univ-awrwk-private-news",
@@ -465,7 +457,7 @@
       "status": "failed",
       "error": "ValueError: Redirect requires verified canonical URL",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "univ-bayan-news",
@@ -480,7 +472,7 @@
       "status": "failed",
       "error": "ValueError: HTML article missing title/link",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "college-alnwr-univ-news",
@@ -536,9 +528,9 @@
       "id": "univ-alayn-news",
       "new_items": 0,
       "status": "failed",
-      "error": "ValueError: HTML article missing title/link",
+      "error": "ValueError: Redirect requires verified canonical URL",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "univ-alamyn-news",
@@ -565,10 +557,9 @@
     {
       "id": "college-amarah-univ-news",
       "new_items": 0,
-      "status": "failed",
-      "error": "ValueError: Discovered feeds failed: ValueError",
+      "status": "ok",
       "needs_attention": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     {
       "id": "jnat-iraq-news",
@@ -591,7 +582,7 @@
       "status": "failed",
       "error": "ValueError: Redirect requires verified canonical URL",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "univ-almaql-news",
@@ -614,15 +605,14 @@
       "status": "failed",
       "error": "ValueError: HTML article missing title/link",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "college-ibn-khldwn-news",
       "new_items": 0,
-      "status": "failed",
-      "error": "ValueError: Discovered feeds failed: ValueError",
+      "status": "ok",
       "needs_attention": false,
-      "consecutive_failures": 4
+      "consecutive_failures": 0
     },
     {
       "id": "college-alaml-sciences-medical-altkhssya-news",
@@ -630,7 +620,7 @@
       "status": "failed",
       "error": "ValueError: HTML article missing title/link",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "univ-alshab-news",
@@ -638,7 +628,7 @@
       "status": "failed",
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "univ-alsraj-private-news",
@@ -650,7 +640,7 @@
       "status": "failed",
       "error": "ValueError: Redirect requires verified canonical URL",
       "needs_attention": true,
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "univ-shl-nineveh-news",
@@ -665,7 +655,7 @@
       "status": "failed",
       "error": "ValueError: Redirect requires verified canonical URL",
       "needs_attention": true,
-      "consecutive_failures": 97
+      "consecutive_failures": 98
     },
     {
       "id": "college-alqbs-private-news",
@@ -681,10 +671,9 @@
     {
       "id": "college-ashtar-news",
       "new_items": 0,
-      "status": "failed",
-      "error": "ValueError: Discovered feeds failed: ValueError",
+      "status": "ok",
       "needs_attention": false,
-      "consecutive_failures": 1
+      "consecutive_failures": 0
     },
     {
       "id": "univ-mhd-alhdarat-news",
